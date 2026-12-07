@@ -258,8 +258,8 @@ At least five,At least five,CARDINAL,,,en,6.6000000000000005
 Victorian,Victorian,NORP,,,en,6.6000000000000005
 Indias,Indias,NORP,0.0291501976284585,0.8208992094861659,en,6.6000000000000005
 more than half a million,more than half a million,CARDINAL,,,en,6.6000000000000005
-300,300,MONEY,,,en,6.500000000000001
 a month,a month,DATE,,,en,6.500000000000001
+300,300,MONEY,,,en,6.500000000000001
 +12 chars,+12 chars,WORK_OF_ART,,,en,6.500000000000001
 "200,000","200,000",CARDINAL,,,en,6.500000000000001
 55,55,CARDINAL,,,en,6.500000000000001
@@ -273,8 +273,8 @@ early Saturday,early Saturday,TIME,,,en,6.4
 37,37,CARDINAL,,,en,6.4
 1.5 million,1.5 million,CARDINAL,,,en,6.4
 "11,000","11,000",MONEY,,,en,6.4
-Borno,Borno,NORP,-1.0932748538011696,1.9595029239766082,en,6.4
 "more than 50,000","more than 50,000",CARDINAL,,,en,6.4
+Borno,Borno,NORP,-1.0932748538011696,1.9595029239766082,en,6.4
 countrys,countrys,NORP,,,en,6.300000000000001
 January,January,DATE,,,en,6.3
 later this week,later this week,DATE,,,en,6.3
@@ -283,24 +283,24 @@ up to,up to,QUANTITY,,,en,6.1000000000000005
 2019,2019,DATE,,,en,6.1000000000000005
 127,127,CARDINAL,,,en,6.1000000000000005
 Hundreds of thousands,Hundreds of thousands,CARDINAL,,,en,6.1000000000000005
-Weeks,Weeks,DATE,,,en,6.000000000000001
 2008,2008,DATE,,,en,6.000000000000001
 the past two days,the past two days,DATE,,,en,6.000000000000001
+Weeks,Weeks,DATE,,,en,6.000000000000001
 a weekend,a weekend,DATE,,,en,6.0
 20 Years,20 Years,DATE,,,en,6.0
 60,60,MONEY,,,en,5.900000000000001
 next year,next year,DATE,,,en,5.900000000000001
-early next week,early next week,DATE,,,en,5.9
 more than a dozen,more than a dozen,CARDINAL,,,en,5.9
+early next week,early next week,DATE,,,en,5.9
 trillions of gallons,trillions of gallons,QUANTITY,,,en,5.9
 At least 30,At least 30,CARDINAL,,,en,5.9
 Japanese,Japanese,NORP,,,en,5.800000000000001
-52,52,CARDINAL,,,en,5.8
 the next few days,the next few days,DATE,,,en,5.8
 35,35,CARDINAL,,,en,5.8
 one year,one year,DATE,,,en,5.8
-tonight,tonight,TIME,,,en,5.7
+52,52,CARDINAL,,,en,5.8
 early Friday,early Friday,DATE,,,en,5.7
+tonight,tonight,TIME,,,en,5.7
 2011,2011,DATE,,,en,5.7
 several days,several days,DATE,,,en,5.6000000000000005
 coming days,coming days,DATE,,,en,5.6000000000000005
@@ -308,18 +308,18 @@ coming days,coming days,DATE,,,en,5.6000000000000005
 zero,zero,CARDINAL,,,en,5.6000000000000005
 Hurricane Helene,Hurricane Helene,EVENT,,,en,5.6
 at least 18,at least 18,CARDINAL,,,en,5.500000000000001
-"1,300","1,300",CARDINAL,,,en,5.5
+66,66,DATE,,,en,5.5
 more than 130,more than 130,CARDINAL,,,en,5.5
 82,82,CARDINAL,,,en,5.5
-66,66,DATE,,,en,5.5
+At least 17,At least 17,CARDINAL,,,en,5.5
 500,500,CARDINAL,,,en,5.5
+"1,300","1,300",CARDINAL,,,en,5.5
 New Year's Day,New Year's Day,EVENT,,,en,5.5
 English,English,LANGUAGE,,,en,5.5
 Sunday afternoon,Sunday afternoon,TIME,,,en,5.5
 last year's,last year's,DATE,,,en,5.5
 "700,000","700,000",CARDINAL,,,en,5.5
 one day,one day,DATE,,,en,5.5
-At least 17,At least 17,CARDINAL,,,en,5.5
 at least 140,at least 140,CARDINAL,,,en,5.5
 early Thursday,early Thursday,DATE,,,en,5.5
 "1,500","1,500",CARDINAL,,,en,5.5
@@ -391,8 +391,8 @@ the past few decades,the past few decades,DATE,,,en,4.6
 at least 145,at least 145,CARDINAL,,,en,4.6
 "around 1,200","around 1,200",CARDINAL,,,en,4.6
 350,350,CARDINAL,,,en,4.6
-February 2026,February 2026,DATE,,,en,4.6
 2pm,2pm,TIME,,,en,4.6
+February 2026,February 2026,DATE,,,en,4.6
 nearly 200,nearly 200,CARDINAL,,,en,4.6
 442,442,CARDINAL,,,en,4.6
 700,700,CARDINAL,,,en,4.6
@@ -436,58 +436,58 @@ more than a million,more than a million,CARDINAL,,,en,4.200000000000001
 Wednesday evening,Wednesday evening,TIME,,,en,4.2
 247,247,CARDINAL,,,en,4.2
 the past 24 hours,the past 24 hours,TIME,,,en,4.2
-498,498,CARDINAL,,,en,4.2
 Democratic,Democratic,NORP,,,en,4.2
+498,498,CARDINAL,,,en,4.2
 "2,000","2,000",CARDINAL,,,en,4.1000000000000005
 more than 30,more than 30,CARDINAL,,,en,4.1
 One year,One year,DATE,,,en,4.1
 the coming weeks,the coming weeks,DATE,,,en,4.0
-1.4 million,1.4 million,CARDINAL,,,en,4.0
 a decade,a decade,DATE,,,en,4.0
-85,85,CARDINAL,,,en,4.0
 "nearly 100,000","nearly 100,000",CARDINAL,,,en,4.0
+85,85,CARDINAL,,,en,4.0
+1.4 million,1.4 million,CARDINAL,,,en,4.0
 2027,2027,CARDINAL,,,en,3.9999999999999996
+Christmas Day,Christmas Day,DATE,,,en,3.9999999999999996
+"15,000","15,000",CARDINAL,,,en,3.9999999999999996
+July 3,July 3,DATE,,,en,3.9999999999999996
 Fourth of July,Fourth of July,DATE,,,en,3.9999999999999996
 140,140,CARDINAL,,,en,3.9999999999999996
-July 3,July 3,DATE,,,en,3.9999999999999996
-"15,000","15,000",CARDINAL,,,en,3.9999999999999996
-Christmas Day,Christmas Day,DATE,,,en,3.9999999999999996
 36,36,CARDINAL,,,en,3.9999999999999996
 at least 11,at least 11,CARDINAL,,,en,3.9000000000000004
-235,235,CARDINAL,,,en,3.9
-at least 14,at least 14,CARDINAL,,,en,3.9
 annually,annually,DATE,,,en,3.9
+at least 14,at least 14,CARDINAL,,,en,3.9
 10th,10th,ORDINAL,,,en,3.9
+235,235,CARDINAL,,,en,3.9
 more than 40,more than 40,CARDINAL,,,en,3.8999999999999995
 "more than 300,000","more than 300,000",CARDINAL,,,en,3.8000000000000003
 At least 5,At least 5,CARDINAL,,,en,3.8
+41,41,CARDINAL,,,en,3.8
 1998,1998,DATE,,,en,3.8
 This year,This year,DATE,,,en,3.8
-last weekend,last weekend,DATE,,,en,3.8
-three years,three years,DATE,,,en,3.8
+week-long,week-long,DATE,,,en,3.8
 "More than 100,000","More than 100,000",CARDINAL,,,en,3.8
 At least 19,At least 19,CARDINAL,,,en,3.8
-week-long,week-long,DATE,,,en,3.8
-41,41,CARDINAL,,,en,3.8
+three years,three years,DATE,,,en,3.8
+last weekend,last weekend,DATE,,,en,3.8
 the afternoon,the afternoon,TIME,,,en,3.7
-81,81,CARDINAL,,,en,3.6999999999999997
-seven days,seven days,DATE,,,en,3.6999999999999997
-midday,midday,TIME,,,en,3.6999999999999997
+more than a decade,more than a decade,DATE,,,en,3.6999999999999997
+January 2024,January 2024,DATE,,,en,3.6999999999999997
 West African,West African,NORP,,,en,3.6999999999999997
-earlier this month,earlier this month,DATE,,,en,3.6999999999999997
 five days,five days,DATE,,,en,3.6999999999999997
+midday,midday,TIME,,,en,3.6999999999999997
+Thirty,Thirty,CARDINAL,,,en,3.6999999999999997
+seven days,seven days,DATE,,,en,3.6999999999999997
+earlier this month,earlier this month,DATE,,,en,3.6999999999999997
+more than 80,more than 80,CARDINAL,,,en,3.6999999999999997
+51,51,CARDINAL,,,en,3.6999999999999997
+81,81,CARDINAL,,,en,3.6999999999999997
 310,310,CARDINAL,,,en,3.6999999999999997
 at least seven,at least seven,CARDINAL,,,en,3.6999999999999997
 Feb 17,Feb 17,DATE,,,en,3.6999999999999997
-Thirty,Thirty,CARDINAL,,,en,3.6999999999999997
-"1-in-1,000-year","1-in-1,000-year",CARDINAL,,,en,3.6999999999999997
-51,51,CARDINAL,,,en,3.6999999999999997
-31,31,CARDINAL,,,en,3.6999999999999997
-January 2024,January 2024,DATE,,,en,3.6999999999999997
-more than a decade,more than a decade,DATE,,,en,3.6999999999999997
-the last week,the last week,DATE,,,en,3.6999999999999997
 seven-year-old,seven-year-old,DATE,,,en,3.6999999999999997
-more than 80,more than 80,CARDINAL,,,en,3.6999999999999997
+the last week,the last week,DATE,,,en,3.6999999999999997
+31,31,CARDINAL,,,en,3.6999999999999997
+"1-in-1,000-year","1-in-1,000-year",CARDINAL,,,en,3.6999999999999997
 2016,2016,DATE,,,en,3.6999999999999997
 908,908,CARDINAL,,,en,3.6999999999999997
 the past year,the past year,DATE,,,en,3.6999999999999997
@@ -513,8 +513,8 @@ More than 17 million,More than 17 million,CARDINAL,,,en,3.6999999999999997
 65,65,CARDINAL,,,en,3.6999999999999997
 nearly half,nearly half,CARDINAL,,,en,3.6999999999999997
 939,939,CARDINAL,,,en,3.6999999999999997
+Jan 22,Jan 22,DATE,,,en,3.6999999999999997
 three-hour,three-hour,TIME,,,en,3.6999999999999997
-nights,nights,TIME,,,en,3.6999999999999997
 At least 40,At least 40,CARDINAL,,,en,3.6999999999999997
 at least 19,at least 19,CARDINAL,,,en,3.6999999999999997
 World Humanoid Games,World Humanoid Games,EVENT,,,en,3.6999999999999997
@@ -531,7 +531,7 @@ June 26,June 26,DATE,,,en,3.6999999999999997
 74,74,CARDINAL,,,en,3.6999999999999997
 nearly 100,nearly 100,CARDINAL,,,en,3.6999999999999997
 three months,three months,DATE,,,en,3.6999999999999997
-Jan 22,Jan 22,DATE,,,en,3.6999999999999997
+nights,nights,TIME,,,en,3.6999999999999997
 six days,six days,DATE,,,en,3.6999999999999997
 Nearly a million,Nearly a million,CARDINAL,,,en,3.6000000000000005
 Dec 4,Dec 4,DATE,,,en,3.6
@@ -735,7 +735,7 @@ Laotian,Laotian,NORP,,,en,2.8
 "around 4,000","around 4,000",CARDINAL,,,en,2.8
 more than half,more than half,CARDINAL,,,en,2.8
 August 2026,August 2026,DATE,,,en,2.8
-late Thursday,late Thursday,TIME,,,en,2.8
+Eighteen,Eighteen,CARDINAL,,,en,2.8
 Iberian,Iberian,NORP,,,en,2.8
 spring,spring,DATE,,,en,2.8
 "more than 379,000","more than 379,000",CARDINAL,,,en,2.8
@@ -751,7 +751,7 @@ This weekend,This weekend,DATE,,,en,2.8
 the next three days,the next three days,DATE,,,en,2.8
 Sunday morning,Sunday morning,TIME,,,en,2.8
 2017,2017,DATE,,,en,2.8
-Eighteen,Eighteen,CARDINAL,,,en,2.8
+late Thursday,late Thursday,TIME,,,en,2.8
 Third,Third,ORDINAL,,,en,2.8
 123,123,CARDINAL,,,en,2.8
 4 p.m.,4 p.m.,TIME,,,en,2.8
@@ -916,8 +916,8 @@ Swiss,Swiss,NORP,,,en,1.9
 over 100,over 100,CARDINAL,,,en,1.9
 at least 400,at least 400,CARDINAL,,,en,1.9
 July 4th,July 4th,DATE,,,en,1.9
-more than 50,more than 50,CARDINAL,,,en,1.9
 late 2025,late 2025,DATE,,,en,1.9
+more than 50,more than 50,CARDINAL,,,en,1.9
 Lebanese,Lebanese,NORP,,,en,1.9
 Tax Day,Tax Day,EVENT,,,en,1.9
 the end of the weekend,the end of the weekend,DATE,,,en,1.9
@@ -1114,15 +1114,15 @@ Capitol,Capitol,FAC,,,en,1.9
 the New Year,the New Year,EVENT,,,en,1.9
 "6,222","6,222",CARDINAL,,,en,1.9
 TechCrunch,TechCrunch,PRODUCT,,,en,1.9
-barely 60 degrees,barely 60 degrees,QUANTITY,,,en,1.9
-+2765 chars,+2765 chars,WORK_OF_ART,,,en,1.9
 MORNING,MORNING,TIME,,,en,1.9
+barely 60 degrees,barely 60 degrees,QUANTITY,,,en,1.9
+over 500,over 500,CARDINAL,,,en,1.9
 "more than 2,700","more than 2,700",CARDINAL,,,en,1.9
 Sri,Sri,NORP,0.28289473684210525,0.46710526315789475,en,1.9
 sout,sout,NORP,,,en,1.9
 A Level 4 Flood Danger Warning,A Level 4 Flood Danger Warning,WORK_OF_ART,,,en,1.9
 "10,715","10,715",CARDINAL,,,en,1.9
-over 500,over 500,CARDINAL,,,en,1.9
++2765 chars,+2765 chars,WORK_OF_ART,,,en,1.9
 Angolan,Angolan,NORP,0.2,0.475,en,1.9
 Amazon,Amazon,PRODUCT,-0.09999999999999998,0.85,en,1.9
 last Monday,last Monday,DATE,,,en,1.9
@@ -1239,7 +1239,7 @@ the months ahead,the months ahead,DATE,,,en,1.9
 July 27,July 27,DATE,,,en,1.9
 at least 217,at least 217,CARDINAL,,,en,1.9
 up to 120 millimetres,up to 120 millimetres,QUANTITY,,,en,1.9
-101,101,CARDINAL,,,en,1.9
+"1,272","1,272",CARDINAL,,,en,1.9
 at least 40,at least 40,CARDINAL,,,en,1.9
 Just two weeks,Just two weeks,DATE,,,en,1.9
 Owerrinta Road,Owerrinta Road,FAC,,,en,1.9
@@ -1290,7 +1290,7 @@ Around 420,Around 420,CARDINAL,,,en,1.9
 early December,early December,DATE,,,en,1.9
 "July 07, 2026 (GLOBE NEWSWIRE)","July 07, 2026 (GLOBE NEWSWIRE)",DATE,,,en,1.9
 the same period last year,the same period last year,DATE,,,en,1.9
-"1,272","1,272",CARDINAL,,,en,1.9
+101,101,CARDINAL,,,en,1.9
 70 years,70 years,DATE,,,en,1.9
 early spring,early spring,DATE,,,en,1.9
 "74,000","74,000",MONEY,,,en,1.9
@@ -1309,7 +1309,7 @@ March 14,March 14,DATE,,,en,1.9
 52%,52%,PERCENT,,,en,1.9
 This Weekend,This Weekend,DATE,,,en,1.9
 Nearly two years,Nearly two years,DATE,,,en,1.9
-at least 75,at least 75,CARDINAL,,,en,1.9
+At least 64,At least 64,CARDINAL,,,en,1.9
 +1241,+1241,CARDINAL,,,en,1.9
 three-week-old,three-week-old,DATE,,,en,1.9
 the night of Feb 18,the night of Feb 18,TIME,,,en,1.9
@@ -1385,7 +1385,7 @@ September 2017,September 2017,DATE,,,en,1.9
 billion-dollar,billion-dollar,MONEY,,,en,1.9
 36%,36%,PERCENT,,,en,1.9
 several thousand,several thousand,CARDINAL,,,en,1.9
-six meters,six meters,QUANTITY,,,en,1.9
+At least 75,At least 75,CARDINAL,,,en,1.9
 Hawaiians,Hawaiians,NORP,,,en,1.9
 the final weekend of June,the final weekend of June,DATE,,,en,1.9
 fifteen,fifteen,CARDINAL,,,en,1.9
@@ -1399,16 +1399,16 @@ less than a year,less than a year,DATE,,,en,1.9
 1954,1954,DATE,,,en,1.9
 the end of the workweek,the end of the workweek,DATE,,,en,1.9
 a few dry days,a few dry days,DATE,,,en,1.9
+six meters,six meters,QUANTITY,,,en,1.9
 More than 41 million,More than 41 million,CARDINAL,,,en,1.9
 late June 2026,late June 2026,DATE,,,en,1.9
-March 9,March 9,DATE,,,en,1.9
 October 2023,October 2023,DATE,,,en,1.9
-At least 75,At least 75,CARDINAL,,,en,1.9
+March 9,March 9,DATE,,,en,1.9
 up to 80,up to 80,CARDINAL,,,en,1.9
+at least 75,at least 75,CARDINAL,,,en,1.9
 about two decades,about two decades,DATE,,,en,1.9
-600 miles,600 miles,QUANTITY,,,en,1.9
 Aug 4,Aug 4,DATE,,,en,1.9
-At least 64,At least 64,CARDINAL,,,en,1.9
+600 miles,600 miles,QUANTITY,,,en,1.9
 one-hour,one-hour,TIME,,,en,1.9
 "480,000","480,000",MONEY,,,en,1.9
 3000,3000,CARDINAL,,,en,1.9
@@ -1478,10 +1478,10 @@ more than 170,more than 170,CARDINAL,,,en,1.8
 twenty feet,twenty feet,QUANTITY,,,en,1.8
 Sept. 26,Sept. 26,DATE,,,en,1.8
 early this month,early this month,DATE,,,en,1.8
-one hour,one hour,TIME,,,en,1.8
-a mere 40 days,a mere 40 days,DATE,,,en,1.8
-roughly four months',roughly four months',DATE,,,en,1.8
 less than half a day,less than half a day,DATE,,,en,1.8
+one hour,one hour,TIME,,,en,1.8
+roughly four months',roughly four months',DATE,,,en,1.8
+a mere 40 days,a mere 40 days,DATE,,,en,1.8
 124,124,CARDINAL,,,en,1.7999999999999998
 July 15th and July 27th,July 15th and July 27th,DATE,,,en,1.7
 1992,1992,DATE,,,en,1.7
@@ -1513,8 +1513,8 @@ the Year,the Year,DATE,,,en,1.7
 the hurricane season,the hurricane season,DATE,,,en,1.7
 a Week,a Week,DATE,,,en,1.7
 Dec 18,Dec 18,DATE,,,en,1.7
-56%,56%,PERCENT,,,en,1.7
 +3789,+3789,CARDINAL,,,en,1.7
+56%,56%,PERCENT,,,en,1.7
 between 2015 and 2024,between 2015 and 2024,CARDINAL,,,en,1.7
 32.3 million,32.3 million,CARDINAL,,,en,1.7
 "Sept. 2, 2026 /PRNewswire/","Sept. 2, 2026 /PRNewswire/",DATE,,,en,1.7
@@ -1651,7 +1651,7 @@ the past 160 years,the past 160 years,DATE,,,en,1.3
 0.5%,0.5%,PERCENT,,,en,1.3
 3 Days,3 Days,DATE,,,en,1.3
 Five minutes,Five minutes,TIME,,,en,1.3
-Tropical Storm Bertha,Tropical Storm Bertha,WORK_OF_ART,0.1621212121212121,1.1515151515151514,en,1.3
+2 p.m.,2 p.m.,TIME,,,en,1.3
 years ago,years ago,DATE,,,en,1.3
 Week,Week,DATE,,,en,1.3
 the next 72 hours,the next 72 hours,DATE,,,en,1.3
@@ -1659,9 +1659,9 @@ the next 72 hours,the next 72 hours,DATE,,,en,1.3
 Tuesday night,Tuesday night,TIME,,,en,1.3
 these days,these days,DATE,,,en,1.3
 14 inches,14 inches,QUANTITY,,,en,1.3
-Dec. 15,Dec. 15,DATE,,,en,1.3
+Tropical Storm Bertha,Tropical Storm Bertha,WORK_OF_ART,0.1621212121212121,1.1515151515151514,en,1.3
 Bengaluru,Bengaluru,NORP,0.023437499999999997,0.0703125,en,1.3
-2 p.m.,2 p.m.,TIME,,,en,1.3
+Dec. 15,Dec. 15,DATE,,,en,1.3
 more than 200 millimetres,more than 200 millimetres,QUANTITY,,,en,1.3
 all week,all week,DATE,,,en,1.3
 her 80s,her 80s,DATE,,,en,1.3
@@ -1690,121 +1690,121 @@ the summer of 2025,the summer of 2025,DATE,,,en,1.3
 Sundays,Sundays,DATE,,,en,1.3
 five-year,five-year,DATE,,,en,1.3
 Tropical Storm Cristina,Tropical Storm Cristina,WORK_OF_ART,,,en,1.3
-July 21,July 21,DATE,,,en,1.3
-Mar 11,Mar 11,DATE,,,en,1.3
-Agric-Isawo Road,Agric-Isawo Road,FAC,,,en,1.3
-"More than 150,000","More than 150,000",CARDINAL,,,en,1.3
-last months,last months,DATE,,,en,1.3
-More than 200,More than 200,CARDINAL,,,en,1.3
 this years,this years,DATE,,,en,1.3
-Stockbridge Road,Stockbridge Road,FAC,,,en,1.3
-"12,000","12,000",CARDINAL,,,en,1.3
-#,#,CARDINAL,,,en,1.3
 Storm Bram,Storm Bram,PRODUCT,,,en,1.3
-the Hill Country,the Hill Country,FAC,-0.07017543859649122,0.3070175438596491,en,1.3
-Danny New,Danny New,FAC,,,en,1.3
-more than 60,more than 60,CARDINAL,,,en,1.3
-$3 billion,$3 billion,MONEY,,,en,1.3
-next year's,next year's,DATE,,,en,1.3
-rainy seasons,rainy seasons,DATE,,,en,1.3
-Aug 10,Aug 10,DATE,,,en,1.3
-nearly a century,nearly a century,DATE,,,en,1.3
-"more than 60,000","more than 60,000",CARDINAL,,,en,1.3
-the next five years,the next five years,DATE,,,en,1.3
-hottest-year,hottest-year,DATE,,,en,1.3
-five decades,five decades,DATE,,,en,1.3
-more than $100 billion,more than $100 billion,MONEY,,,en,1.3
-"1,230","1,230",CARDINAL,,,en,1.3
-JULY 04,JULY 04,DATE,,,en,1.3
-around $850,around $850,MONEY,,,en,1.3
-Argentine,Argentine,NORP,,,en,1.3
-December day,December day,DATE,,,en,1.3
 Grand Canal Dock,Grand Canal Dock,FAC,,,en,1.3
-over 50,over 50,CARDINAL,,,en,1.3
-nearly three months,nearly three months,DATE,,,en,1.3
+next year's,next year's,DATE,,,en,1.3
+Argentine,Argentine,NORP,,,en,1.3
+nearly a century,nearly a century,DATE,,,en,1.3
+Danny New,Danny New,FAC,,,en,1.3
+"12,000","12,000",CARDINAL,,,en,1.3
+"more than 60,000","more than 60,000",CARDINAL,,,en,1.3
+rainy seasons,rainy seasons,DATE,,,en,1.3
+Mar 11,Mar 11,DATE,,,en,1.3
+the next five years,the next five years,DATE,,,en,1.3
+Agric-Isawo Road,Agric-Isawo Road,FAC,,,en,1.3
+hottest-year,hottest-year,DATE,,,en,1.3
+Stockbridge Road,Stockbridge Road,FAC,,,en,1.3
+last months,last months,DATE,,,en,1.3
+July 21,July 21,DATE,,,en,1.3
+five decades,five decades,DATE,,,en,1.3
+December day,December day,DATE,,,en,1.3
+#,#,CARDINAL,,,en,1.3
+$3 billion,$3 billion,MONEY,,,en,1.3
+more than 60,more than 60,CARDINAL,,,en,1.3
+around $850,around $850,MONEY,,,en,1.3
+Aug 10,Aug 10,DATE,,,en,1.3
 Covid,Covid,NORP,,,en,1.3
-October 29,October 29,DATE,,,en,1.2000000000000002
-188,188,CARDINAL,,,en,1.2000000000000002
-Oct 7,Oct 7,DATE,,,en,1.2000000000000002
-Black Friday,Black Friday,EVENT,,,en,1.2000000000000002
+the Hill Country,the Hill Country,FAC,-0.07017543859649122,0.3070175438596491,en,1.3
+nearly three months,nearly three months,DATE,,,en,1.3
+more than $100 billion,more than $100 billion,MONEY,,,en,1.3
+"More than 150,000","More than 150,000",CARDINAL,,,en,1.3
+JULY 04,JULY 04,DATE,,,en,1.3
+More than 200,More than 200,CARDINAL,,,en,1.3
+over 50,over 50,CARDINAL,,,en,1.3
+"1,230","1,230",CARDINAL,,,en,1.3
 73%,73%,PERCENT,,,en,1.2000000000000002
-this autumn,this autumn,DATE,,,en,1.2000000000000002
-early October,early October,DATE,,,en,1.2000000000000002
 late-night,late-night,TIME,,,en,1.2000000000000002
-October 28,October 28,DATE,,,en,1.2000000000000002
-more than six months,more than six months,DATE,,,en,1.2000000000000002
-autumn,autumn,DATE,,,en,1.2000000000000002
+this autumn,this autumn,DATE,,,en,1.2000000000000002
+Oct 7,Oct 7,DATE,,,en,1.2000000000000002
 Nazi,Nazi,NORP,,,en,1.2000000000000002
+more than six months,more than six months,DATE,,,en,1.2000000000000002
+October 28,October 28,DATE,,,en,1.2000000000000002
+autumn,autumn,DATE,,,en,1.2000000000000002
+October 29,October 29,DATE,,,en,1.2000000000000002
+Black Friday,Black Friday,EVENT,,,en,1.2000000000000002
+early October,early October,DATE,,,en,1.2000000000000002
+188,188,CARDINAL,,,en,1.2000000000000002
 nearly 23%,nearly 23%,PERCENT,,,en,1.2
-this April,this April,DATE,,,en,1.2
-Operation Metro Surge,Operation Metro Surge,FAC,,,en,1.2
-5th,5th,ORDINAL,,,en,1.2
-just a third,just a third,CARDINAL,,,en,1.2
-September 8,September 8,DATE,,,en,1.2
-19th,19th,ORDINAL,,,en,1.2
-Rwandan,Rwandan,NORP,,,en,1.2
-11th,11th,ORDINAL,,,en,1.2
-75th,75th,ORDINAL,,,en,1.2
-the first days of meteorological summer,the first days of meteorological summer,DATE,,,en,1.2
-Arc,Arc,PRODUCT,,,en,1.2
-the Panama Canal,the Panama Canal,FAC,,,en,1.2
 the WA Day long weekend,the WA Day long weekend,DATE,,,en,1.2
-hundreds of miles,hundreds of miles,QUANTITY,,,en,1.2
-10 Seconds,10 Seconds,TIME,,,en,1.2
-220%,220%,PERCENT,,,en,1.2
-Hungarian,Hungarian,NORP,,,en,1.2
+September 8,September 8,DATE,,,en,1.2
+5th,5th,ORDINAL,,,en,1.2
+Arc,Arc,PRODUCT,,,en,1.2
+just a third,just a third,CARDINAL,,,en,1.2
 about 200,about 200,CARDINAL,,,en,1.2
+the first days of meteorological summer,the first days of meteorological summer,DATE,,,en,1.2
 Q1,Q1,CARDINAL,,,en,1.2
+Rwandan,Rwandan,NORP,,,en,1.2
+the Panama Canal,the Panama Canal,FAC,,,en,1.2
+hundreds of miles,hundreds of miles,QUANTITY,,,en,1.2
+220%,220%,PERCENT,,,en,1.2
+11th,11th,ORDINAL,,,en,1.2
+19th,19th,ORDINAL,,,en,1.2
+Operation Metro Surge,Operation Metro Surge,FAC,,,en,1.2
+75th,75th,ORDINAL,,,en,1.2
+this April,this April,DATE,,,en,1.2
+10 Seconds,10 Seconds,TIME,,,en,1.2
+Hungarian,Hungarian,NORP,,,en,1.2
+the First World War,the First World War,EVENT,,,en,1.1
+the recent 30 years,the recent 30 years,DATE,,,en,1.1
+Earlier this year,Earlier this year,DATE,,,en,1.1
+190,190,CARDINAL,,,en,1.1
+Sept. 28,Sept. 28,DATE,,,en,1.1
+end-of-year,end-of-year,DATE,,,en,1.1
 Swastika,Swastika,NORP,,,en,1.1
 fifty years ago,fifty years ago,DATE,,,en,1.1
-Sept. 28,Sept. 28,DATE,,,en,1.1
-185 mph,185 mph,QUANTITY,,,en,1.1
-[2 years,[2 years,DATE,,,en,1.1
-up to five metres,up to five metres,QUANTITY,,,en,1.1
-a few months,a few months,DATE,,,en,1.1
-7;10 PM EST,7;10 PM EST,TIME,,,en,1.1
-the First World War,the First World War,EVENT,,,en,1.1
-"May 7, 1915","May 7, 1915",DATE,,,en,1.1
-180km,180km,QUANTITY,,,en,1.1
-end-of-year,end-of-year,DATE,,,en,1.1
 10 NOV 1975,10 NOV 1975,DATE,,,en,1.1
-another weekend,another weekend,DATE,,,en,1.1
-nine months,nine months,DATE,,,en,1.1
-53.03,53.03,CARDINAL,,,en,1.1
-that month,that month,DATE,,,en,1.1
-Earlier this year,Earlier this year,DATE,,,en,1.1
-full-year,full-year,DATE,,,en,1.1
-up to four million,up to four million,CARDINAL,,,en,1.1
-late last month,late last month,DATE,,,en,1.1
-just three,just three,CARDINAL,,,en,1.1
-11 years later,11 years later,DATE,,,en,1.1
-2025 America,2025 America,QUANTITY,,,en,1.1
-25 years,25 years,DATE,,,en,1.1
-the recent 30 years,the recent 30 years,DATE,,,en,1.1
-"153,074","153,074",CARDINAL,,,en,1.1
-more than 1.4 million,more than 1.4 million,CARDINAL,,,en,1.1
+185 mph,185 mph,QUANTITY,,,en,1.1
 1 million,1 million,CARDINAL,,,en,1.1
-Nov 6,Nov 6,DATE,,,en,1.1
-more than a few,more than a few,CARDINAL,,,en,1.1
+180km,180km,QUANTITY,,,en,1.1
+full-year,full-year,DATE,,,en,1.1
 the fall fire season,the fall fire season,DATE,,,en,1.1
-190,190,CARDINAL,,,en,1.1
-Typhoon Fung-wong's,Typhoon Fung-wong's,EVENT,,,en,1.1
+late last month,late last month,DATE,,,en,1.1
+"May 7, 1915","May 7, 1915",DATE,,,en,1.1
+just three,just three,CARDINAL,,,en,1.1
+another weekend,another weekend,DATE,,,en,1.1
+[2 years,[2 years,DATE,,,en,1.1
+up to four million,up to four million,CARDINAL,,,en,1.1
+Nov 6,Nov 6,DATE,,,en,1.1
 Amazonian,Amazonian,NORP,,,en,1.1
+nine months,nine months,DATE,,,en,1.1
 the Great Smoky Mountains,the Great Smoky Mountains,EVENT,,,en,1.1
 early July,early July,DATE,,,en,1.1
 this Friday,this Friday,DATE,,,en,1.1
+more than a few,more than a few,CARDINAL,,,en,1.1
+53.03,53.03,CARDINAL,,,en,1.1
+a few months,a few months,DATE,,,en,1.1
+that month,that month,DATE,,,en,1.1
+more than 1.4 million,more than 1.4 million,CARDINAL,,,en,1.1
+"153,074","153,074",CARDINAL,,,en,1.1
 just two hours,just two hours,TIME,,,en,1.1
 less than 0.1%,less than 0.1%,PERCENT,,,en,1.1
-last January's,last January's,DATE,,,en,1.0
+25 years,25 years,DATE,,,en,1.1
+2025 America,2025 America,QUANTITY,,,en,1.1
+11 years later,11 years later,DATE,,,en,1.1
+Typhoon Fung-wong's,Typhoon Fung-wong's,EVENT,,,en,1.1
+7;10 PM EST,7;10 PM EST,TIME,,,en,1.1
+up to five metres,up to five metres,QUANTITY,,,en,1.1
 80km,80km,QUANTITY,,,en,1.0
-Over 200,Over 200,CARDINAL,,,en,1.0
-a single night,a single night,TIME,,,en,1.0
-30% to 50%,30% to 50%,PERCENT,,,en,1.0
-30 years,30 years,DATE,,,en,1.0
-September 7,September 7,DATE,,,en,1.0
+Whychus Creek,Whychus Creek,FAC,,,en,1.0
+last January's,last January's,DATE,,,en,1.0
 January 2020,January 2020,DATE,,,en,1.0
 over 1,over 1,CARDINAL,,,en,1.0
-Whychus Creek,Whychus Creek,FAC,,,en,1.0
+30% to 50%,30% to 50%,PERCENT,,,en,1.0
+Over 200,Over 200,CARDINAL,,,en,1.0
+30 years,30 years,DATE,,,en,1.0
+a single night,a single night,TIME,,,en,1.0
+September 7,September 7,DATE,,,en,1.0
 186,186,CARDINAL,,,en,1.0
 H1 2025,H1 2025,CARDINAL,,,en,1.0
 1.6,1.6,MONEY,,,en,1.0
@@ -2253,12 +2253,12 @@ up to 40%,up to 40%,PERCENT,,,en,1.0
 +5647 chars,+5647 chars,WORK_OF_ART,,,en,1.0
 "Nearly 795,000","Nearly 795,000",CARDINAL,,,en,1.0
 508 millimeters,508 millimeters,QUANTITY,,,en,1.0
-nearly 20 inches,nearly 20 inches,QUANTITY,,,en,1.0
 "nearly 795,000","nearly 795,000",CARDINAL,,,en,1.0
-2.37 inches,2.37 inches,QUANTITY,,,en,1.0
+nearly 20 inches,nearly 20 inches,QUANTITY,,,en,1.0
 12 December 2025,12 December 2025,DATE,,,en,1.0
-the Boca Raton Airport,the Boca Raton Airport,FAC,,,en,1.0
+2.37 inches,2.37 inches,QUANTITY,,,en,1.0
 The End of an Era,The End of an Era,WORK_OF_ART,,,en,1.0
+two-year-long,two-year-long,DATE,,,en,1.0
 15-19 inches,15-19 inches,QUANTITY,,,en,1.0
 about 15 feet,about 15 feet,QUANTITY,,,en,1.0
 just six hours,just six hours,TIME,,,en,1.0
@@ -2289,9 +2289,9 @@ Tens Of Thousands,Tens Of Thousands,CARDINAL,,,en,1.0
 1851,1851,DATE,,,en,1.0
 175 mph,175 mph,QUANTITY,,,en,1.0
 Winter Storm Byron,Winter Storm Byron,DATE,,,en,1.0
-two-year-long,two-year-long,DATE,,,en,1.0
 the Royal Johannes,the Royal Johannes,FAC,,,en,1.0
 Sixty million,Sixty million,CARDINAL,,,en,1.0
+"Friday, Dec. 12","Friday, Dec. 12",DATE,,,en,1.0
 Cloud 11 Creative Park / Snøhetta,Cloud 11 Creative Park / Snøhetta,EVENT,,,en,1.0
 the beginning of this month,the beginning of this month,DATE,,,en,1.0
 min,min,CARDINAL,,,en,1.0
@@ -2321,9 +2321,9 @@ the 2026 fiscal year,the 2026 fiscal year,DATE,,,en,1.0
 1977,1977,DATE,,,en,1.0
 140mph,140mph,QUANTITY,,,en,1.0
 40bn,40bn,MONEY,,,en,1.0
-"Friday, Dec. 12","Friday, Dec. 12",DATE,,,en,1.0
-over a decade,over a decade,DATE,,,en,1.0
 about two feet,about two feet,QUANTITY,,,en,1.0
+over a decade,over a decade,DATE,,,en,1.0
+the Boca Raton Airport,the Boca Raton Airport,FAC,,,en,1.0
 Dec. 13—Another,Dec. 13—Another,DATE,,,en,1.0
 "Monday, Oct. 27","Monday, Oct. 27",DATE,,,en,1.0
 Dec. 13Another,Dec. 13Another,DATE,,,en,1.0
@@ -2808,8 +2808,8 @@ Mote Park,Mote Park,FAC,,,en,1.0
 St Margaret's-at-Cliffe,St Margaret's-at-Cliffe,FAC,,,en,1.0
 several weeks,several weeks,DATE,,,en,1.0
 only a few miles,only a few miles,QUANTITY,,,en,1.0
-At least 98,At least 98,CARDINAL,,,en,1.0
-at least 95,at least 95,CARDINAL,,,en,1.0
+341,341,CARDINAL,,,en,1.0
+133 missin,133 missin,QUANTITY,,,en,1.0
 540,540,CARDINAL,,,en,1.0
 their fourth day,their fourth day,DATE,,,en,1.0
 thousands of metres,thousands of metres,QUANTITY,,,en,1.0
@@ -2824,9 +2824,9 @@ Explosion Heard at Disney,Explosion Heard at Disney,WORK_OF_ART,,,en,1.0
 ",PRODUCT,,,en,1.0
 "more than 5,000 acres","more than 5,000 acres",QUANTITY,,,en,1.0
 +3826 chars,+3826 chars,WORK_OF_ART,,,en,1.0
-133 missin,133 missin,QUANTITY,,,en,1.0
-341,341,CARDINAL,,,en,1.0
 at least 98,at least 98,CARDINAL,,,en,1.0
+at least 95,at least 95,CARDINAL,,,en,1.0
+At least 98,At least 98,CARDINAL,,,en,1.0
 +4549 chars,+4549 chars,WORK_OF_ART,,,en,1.0
 the evening of July 19,the evening of July 19,TIME,,,en,1.0
 More than a thousand,More than a thousand,CARDINAL,,,en,1.0
@@ -3518,8 +3518,8 @@ Summer Season,Summer Season,DATE,,,en,1.0
 Tomline,Tomline,NORP,,,en,1.0
 Lagos Road,Lagos Road,FAC,,,en,1.0
 more than three and a half,more than three and a half,CARDINAL,,,en,1.0
-5:00 PM,5:00 PM,TIME,,,en,1.0
 just five weeks,just five weeks,DATE,,,en,1.0
+5:00 PM,5:00 PM,TIME,,,en,1.0
 60 mile,60 mile,QUANTITY,,,en,1.0
 Extremist,Extremist,NORP,,,en,1.0
 "over 7,000","over 7,000",CARDINAL,,,en,1.0
@@ -3624,9 +3624,9 @@ between 2024-2036,between 2024-2036,DATE,,,en,1.0
 another rainy day,another rainy day,DATE,,,en,1.0
 nearly two weeks,nearly two weeks,DATE,,,en,1.0
 over summer,over summer,DATE,,,en,1.0
-$100m,$100m,MONEY,,,en,1.0
 +6902 chars,+6902 chars,WORK_OF_ART,,,en,1.0
 as early as Saturday,as early as Saturday,DATE,,,en,1.0
+$100m,$100m,MONEY,,,en,1.0
 +8067,+8067,CARDINAL,,,en,1.0
 at least £10.5 billion,at least £10.5 billion,MONEY,,,en,1.0
 "as little as $20,000$50,000","as little as $20,000$50,000",MONEY,,,en,1.0
@@ -6294,11 +6294,11 @@ his first six months,his first six months,DATE,,,en,1.0
 Rainmaker,Rainmaker,NORP,,,en,1.0
 Nine months ago,Nine months ago,DATE,,,en,1.0
 well over 100,well over 100,CARDINAL,,,en,1.0
-3:30 a.m.,3:30 a.m.,TIME,,,en,1.0
 Earlier in the year,Earlier in the year,DATE,,,en,1.0
 "Aug. 9, 2022","Aug. 9, 2022",DATE,,,en,1.0
 the Water Crises,the Water Crises,EVENT,,,en,1.0
 the morning of June 29th,the morning of June 29th,TIME,,,en,1.0
+3:30 a.m.,3:30 a.m.,TIME,,,en,1.0
 46%,46%,PERCENT,,,en,1.0
 7/11,7/11,CARDINAL,,,en,1.0
 about 3 a.m.,about 3 a.m.,TIME,,,en,1.0
